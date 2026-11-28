@@ -45,10 +45,13 @@
   else if (galleryId == 3) {
     $("#galleryTitle").text("Big Bend 2026");
     galleryPath = '/img/photography/gallery-3/';
-    galleryImages = ['balanced_rock_1.jpg', 'balanced_rock_2.jpg', 'balanced_rock_3.jpg', 'cerro_castellan.jpg', 'chisos_window_sunset.jpg',
-                    'grapevine_hills.jpg', 'pine_canyon_1.jpg', 'pine_canyon_2.jpg', 'pine_canyon_road.jpg', 'rio_grande_village_sunset_1.jpg',
-                    'rio_grande_village_sunset_2.jpg', 'rio_grande_village_sunset_3.jpg', 'sierra_del_carmen_1.jpg', 'sierra_del_carmen_2.jpg',
-                    'window_oak_spring_1.jpg', 'window_oak_spring_2.jpg', 'window_oak_spring_3.jpg', 'window_oak_spring_4.jpg']
+    galleryImages = ['ammonite_fossil.jpg', 'ariocarpus_fissuratus_1.jpg', 'ariocarpus_fissuratus_2.jpg', 'autumn_flowers.jpg', 'balanced_rock_1.jpg',
+                     'balanced_rock_2.jpg', 'balanced_rock_3.jpg', 'cerro_castellan.jpg', 'chisos_moonrise.jpg', 'chisos_window_sunset.jpg',
+                     'eagles_claw_cactus.jpg', 'grapevine_hills.jpg', 'hot_springs_canyon_1.jpg', 'hot_springs_canyon_2.jpg', 'hot_springs_canyon_3.jpg',
+                     'mule_ears_1.jpg', 'mule_ears_2.jpg', 'pine_canyon_1.jpg', 'pine_canyon_2.jpg', 'pine_canyon_road.jpg', 'prickly_pear.jpg',
+                     'rio_grande_village_sunset_1.jpg', 'rio_grande_village_sunset_2.jpg', 'rio_grande_village_sunset_3.jpg', 'sierra_del_carmen_1.jpg',
+                     'sierra_del_carmen_2.jpg', 'sierra_del_carmen_3.jpg', 'smoky_creek.jpg', 'tarantula_1.jpg', 'tarantula_2.jpg', 'tarantula_3.jpg',
+                     'trap_mountain.jpg', 'window_oak_spring_1.jpg', 'window_oak_spring_2.jpg', 'window_oak_spring_3.jpg', 'window_oak_spring_4.jpg']
   }
   else if (galleryId == 4) {
     $("#galleryTitle").text("Iceland 2026");
